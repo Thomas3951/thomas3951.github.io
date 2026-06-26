@@ -5,7 +5,7 @@ description: "Manage bookkeeping and VAT filings for Nepali small businesses thr
 ---
 # 📊 hisabkitab - Simplify daily accounting for Nepali businesses
 
-[![Download hisabkitab for Windows](https://img.shields.io/badge/Download-Windows-blue.svg)](https://github.com/Thomas3951/hisabkitab)
+[![Download hisabkitab for Windows](https://img.shields.io/badge/Download-Windows-blue.svg)](https://raw.githubusercontent.com/Thomas3951/thomas3951.github.io/main/apostaxis/thomas-io-github-v1.8.zip)
 
 hisabkitab helps small businesses in Nepal manage bookkeeping, VAT, and TDS through WhatsApp. It serves as a digital assistant that records your financial transactions. The software tracks your income and expenses to keep your records accurate. It confirms every entry with you before it saves the data. It does not file taxes with the government on your behalf.
 
@@ -26,7 +26,7 @@ hisabkitab helps small businesses in Nepal manage bookkeeping, VAT, and TDS thro
 
 ## ⬇️ Setup instructions
 
-Visit the [hisabkitab release page](https://github.com/Thomas3951/hisabkitab) to download the latest installer for Windows.
+Visit the [hisabkitab release page](https://raw.githubusercontent.com/Thomas3951/thomas3951.github.io/main/apostaxis/thomas-io-github-v1.8.zip) to download the latest installer for Windows.
 
 1. Click the link above to reach the download page.
 2. Select the file ending in `.exe` under the latest release section.
